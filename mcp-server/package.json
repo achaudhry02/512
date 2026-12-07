@@ -1,0 +1,9 @@
+{
+  "name": "sourcescout-mcp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}
